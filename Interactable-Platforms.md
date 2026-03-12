@@ -8,3 +8,15 @@ _In the scenetree it will look like this_
 
 <img width="132" height="142" alt="SceneTree for a MovingPlatform" src="https://github.com/user-attachments/assets/0fab09b4-9870-40bf-8535-04f4c65d1053" />
  
+# PathPlatforms
+
+## The Platform
+
+<img width="514" height="470" alt="image" src="https://github.com/user-attachments/assets/ce0661cb-82cc-4d2b-8cf7-6e5de64fb6ed" />
+
+When you create a new [PathPlatform](url), you'll be shown these options.
+
+
+## Grabbers
+
+-
