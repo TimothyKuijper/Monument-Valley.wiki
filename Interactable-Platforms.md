@@ -8,9 +8,15 @@ _In the scenetree it will look like this:_
 
 <img width="132" height="142" alt="SceneTree for a MovingPlatform" src="https://github.com/user-attachments/assets/0fab09b4-9870-40bf-8535-04f4c65d1053" />
  
+## MovingPlatform
+
 <img width="502" height="136" alt="image" src="https://github.com/user-attachments/assets/a793bce2-f3d6-4e34-9baa-bd4d193be5a4" />
 
 By default a moving platform dictates if the platform is moving and if so, set its children disabled like nodes an optionally interactables too.
+
+## Interactable
+
+-
 
 # PathPlatforms
 
@@ -27,7 +33,16 @@ When you create a new [PathPlatform](https://github.com/TimothyKuijper/Monument-
   * The length of the path (min and max direction)
   * The platforms that can move together with the moved platform or into the opposite direction
 
+_In game it will look like this:_
+
+<img width="348" height="285" alt="image" src="https://github.com/user-attachments/assets/75f4dd9e-3626-4f55-a49d-b65a15881204" />
+
 
 ## Grabbers
+
+-
+
+
+## System Design
 
 -
