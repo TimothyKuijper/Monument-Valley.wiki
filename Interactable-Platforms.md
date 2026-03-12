@@ -8,13 +8,19 @@ _In the scenetree it will look like this_
 
 <img width="132" height="142" alt="SceneTree for a MovingPlatform" src="https://github.com/user-attachments/assets/0fab09b4-9870-40bf-8535-04f4c65d1053" />
  
+<img width="502" height="136" alt="image" src="https://github.com/user-attachments/assets/a793bce2-f3d6-4e34-9baa-bd4d193be5a4" />
+
+By default a moving platform dictates if the platform is moving and if so, set its children disabled like nodes an optionally interactables too.
+
 # PathPlatforms
 
 ## The Platform
 
 <img width="514" height="470" alt="image" src="https://github.com/user-attachments/assets/ce0661cb-82cc-4d2b-8cf7-6e5de64fb6ed" />
 
-When you create a new [PathPlatform](url), you'll be shown these options.
+When you create a new [PathPlatform](https://github.com/TimothyKuijper/Monument-Valley/blob/c990a475b0e65102d49a3e7c2c884223c06eed35/Assets/Scripts/Environment/MovingPlatforms/Platforms/PathPlatform.cs), you'll be shown these options. Here you can edit several things:
+
+
 
 
 ## Grabbers
