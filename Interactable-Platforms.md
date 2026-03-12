@@ -20,7 +20,12 @@ By default a moving platform dictates if the platform is moving and if so, set i
 
 When you create a new [PathPlatform](https://github.com/TimothyKuijper/Monument-Valley/blob/c990a475b0e65102d49a3e7c2c884223c06eed35/Assets/Scripts/Environment/MovingPlatforms/Platforms/PathPlatform.cs), you'll be shown these options. Here you can edit several things:
 
-
+* Base settings of MovingPlatforms
+* How quickly the platform snaps to a unifmorm position
+* Editing settings (these are intended for level designers)
+* * Direction the path takes
+* * The length of the path (min and max direction)
+* * The platforms that can move together with the moved platform or into the opposite direction
 
 
 ## Grabbers
