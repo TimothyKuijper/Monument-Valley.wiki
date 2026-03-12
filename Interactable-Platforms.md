@@ -4,7 +4,7 @@ Interactable platforms allow the player to move platforms around the level. Thes
 
 It's Important to note that this interactable can only be put as a child of the appropriate moving platform. The reasoning behind using inheritence between types of moving platforms and interactables is to avoid repeated behaviours between these types.
 
-_In the scenetree it will look like this_
+_In the scenetree it will look like this:_
 
 <img width="132" height="142" alt="SceneTree for a MovingPlatform" src="https://github.com/user-attachments/assets/0fab09b4-9870-40bf-8535-04f4c65d1053" />
  
