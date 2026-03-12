@@ -1,1 +1,8 @@
-.
+# Basics
+
+Interactable platforms allow the player to move platforms around the level. These can either rotate or be dragged along a path. Every type of moving platform inherits from a baseclass called [MovingPlatform](URL Here). A type of MovingPlatform can also be moved by dragging by adding an object derived by [PlatformInteractable](URL Here) as a child.
+
+_In the scenetree it will look like this_
+
+<img width="132" height="142" alt="SceneTree for a MovingPlatform" src="https://github.com/user-attachments/assets/0fab09b4-9870-40bf-8535-04f4c65d1053" />
+ 
