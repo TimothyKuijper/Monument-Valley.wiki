@@ -1,6 +1,6 @@
 # Basics
 
-Interactable platforms allow the player to move platforms around the level. These can either rotate or be dragged along a path. Every type of moving platform inherits from a baseclass called [MovingPlatform](URL Here). A type of MovingPlatform can also be moved by dragging by adding an object derived by [PlatformInteractable](URL Here) as a child.
+Interactable platforms allow the player to move platforms around the level. These can either rotate or be dragged along a path. Every type of moving platform inherits from a baseclass called [MovingPlatform](https://github.com/TimothyKuijper/Monument-Valley/blob/c990a475b0e65102d49a3e7c2c884223c06eed35/Assets/Scripts/Environment/MovingPlatforms/MovingPlatform.cs). A type of MovingPlatform can also be moved by dragging by adding an object derived by [PlatformInteractable](URL Here) as a child.
 
 _In the scenetree it will look like this_
 
