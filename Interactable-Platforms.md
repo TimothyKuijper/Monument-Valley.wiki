@@ -23,9 +23,9 @@ When you create a new [PathPlatform](https://github.com/TimothyKuijper/Monument-
 * Base settings of MovingPlatforms
 * How quickly the platform snaps to a unifmorm position
 * Editing settings (these are intended for level designers)
-* * Direction the path takes
-* * The length of the path (min and max direction)
-* * The platforms that can move together with the moved platform or into the opposite direction
+  * Direction the path takes
+  * The length of the path (min and max direction)
+  * The platforms that can move together with the moved platform or into the opposite direction
 
 
 ## Grabbers
